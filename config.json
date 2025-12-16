@@ -1,0 +1,42 @@
+{
+  "weights": {
+    "role_fit": 30,
+    "scientific_intent": 40,
+    "company_intent": 20,
+    "location": 10
+  },
+
+  "hub_locations": [
+    "Cambridge, MA",
+    "Boston, MA",
+    "South San Francisco, CA",
+    "Basel, Switzerland",
+    "Cambridge, UK",
+    "Oxford, UK"
+  ],
+
+  "senior_titles": [
+    "Director",
+    "Head",
+    "VP",
+    "Vice President",
+    "Principal"
+  ],
+
+  "science_keywords": [
+    "liver",
+    "toxicity",
+    "dili",
+    "hepatic",
+    "3d",
+    "organ-on-chip"
+  ],
+
+  "company_keywords": [
+    "series",
+    "biotech",
+    "grant",
+    "venture",
+    "funded"
+  ]
+}
